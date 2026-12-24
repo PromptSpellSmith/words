@@ -1,0 +1,18 @@
+{
+  "word": "Chiaroscuro",
+  "say": "kee-ar-uh-SKYOOR-oh",
+  "field": "Light",
+  "you_might_say": [
+    "light it like a Caravaggio",
+    "make the face come out of the dark",
+    "one strong light and deep shadows",
+    "dramatic painting light"
+  ],
+  "meaning": "Strong light and dark used to model a form.",
+  "use": "Shape the violin with chiaroscuro. Let a narrow beam pick out one curved edge against the dark room.",
+  "near": {
+    "word": "High-key lighting",
+    "note": "A high-key scene keeps most tones bright with relatively little contrast."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/chiaroscuro"
+}

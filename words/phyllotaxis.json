@@ -1,0 +1,18 @@
+{
+  "word": "Phyllotaxis",
+  "say": "fil-uh-TAK-sis",
+  "field": "Botany",
+  "you_might_say": [
+    "arrange the dots like a sunflower",
+    "spiral of seeds",
+    "pack circles in a natural spiral",
+    "petals that spiral out without lining up"
+  ],
+  "meaning": "The arrangement of leaves or other plant parts around a stem or growing point.",
+  "use": "Borrow the spiral phyllotaxis of a sunflower. Place each new disk 137.5 degrees from the last.",
+  "near": {
+    "word": "Bilateral symmetry",
+    "note": "Bilateral symmetry describes reflection across one dividing line."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/phyllotaxis"
+}

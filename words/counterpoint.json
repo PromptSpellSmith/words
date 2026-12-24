@@ -1,0 +1,17 @@
+{
+  "word": "Counterpoint",
+  "say": "KOWN-ter-point",
+  "field": "Music",
+  "you_might_say": [
+    "two melodies at the same time that fit together",
+    "the second voice just copies the first",
+    "give the bass a tune of its own"
+  ],
+  "meaning": "Independent melodic lines heard together in a meaningful relationship.",
+  "use": "Write a second flute line in counterpoint to the first. Let one rise as the other falls.",
+  "near": {
+    "word": "Unison",
+    "note": "In unison the voices share the same notes at the same time."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/counterpoint"
+}

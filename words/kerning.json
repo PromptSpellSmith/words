@@ -1,0 +1,18 @@
+{
+  "word": "Kerning",
+  "say": "KUR-ning",
+  "field": "Typography",
+  "you_might_say": [
+    "the gap between these two letters looks wrong",
+    "A and V are too far apart",
+    "one pair of letters in the logo looks off",
+    "fix the hole between two letters"
+  ],
+  "meaning": "Adjusting the space between a particular pair of letters.",
+  "use": "Tighten the kerning between the T and o in Tomorrow. Leave the rest of the word alone.",
+  "near": {
+    "word": "Tracking",
+    "note": "Tracking changes spacing across a whole run of text."
+  },
+  "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning"
+}

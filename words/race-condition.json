@@ -1,0 +1,18 @@
+{
+  "word": "Race condition",
+  "say": "race kun-DISH-un",
+  "field": "Programming",
+  "you_might_say": [
+    "it works sometimes",
+    "it fails only when both requests come at once",
+    "two clicks at the same time break it",
+    "the result depends on which one finishes first"
+  ],
+  "meaning": "A fault that depends on the relative order or timing of operations.",
+  "use": "Force the older request to finish last. Test for a race condition by checking which result the screen keeps.",
+  "near": {
+    "word": "Timeout",
+    "note": "A timeout limits how long an operation may take."
+  },
+  "reference": "https://maxrozen.com/race-conditions-fetching-data-react-with-useeffect"
+}

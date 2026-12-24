@@ -1,0 +1,18 @@
+{
+  "word": "Poisson disc sampling",
+  "say": "pwah-SOHN disk SAM-pling",
+  "field": "Pattern",
+  "you_might_say": [
+    "the trees clump together",
+    "spread them randomly but evenly",
+    "random placement leaves bare patches",
+    "scatter the stars so they don't bunch up"
+  ],
+  "meaning": "Scattering things at random, but never closer than a set distance, so they look natural and don't clump.",
+  "use": "Scatter 260 trees with Poisson disc sampling. No two trunks closer than 30 pixels, no bare patches, and no rows. It should look like a real wood, not an orchard.",
+  "near": {
+    "word": "Jittered grid",
+    "note": "A jittered grid puts one thing in each square and pushes it off the middle. It's simpler, but neighbours can still touch."
+  },
+  "reference": "https://bost.ocks.org/mike/algorithms/"
+}

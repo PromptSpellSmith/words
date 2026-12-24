@@ -1,0 +1,17 @@
+{
+  "word": "Beating",
+  "say": "BEE-ting",
+  "field": "Sound",
+  "you_might_say": [
+    "the two notes wobble when they play together",
+    "a slow pulsing between two strings",
+    "the tone throbs when I tune the guitar"
+  ],
+  "meaning": "The slow wobble in loudness when two notes are almost the same. The closer they get, the slower it goes, and it stops when they match.",
+  "use": "Let people hear the piano drift out of tune. Detune one of the three strings by 5 cents so the note starts beating, then slow the beating to nothing as they turn the pin.",
+  "near": {
+    "word": "Vibrato",
+    "note": "Vibrato moves the pitch of one note up and down. Beating needs two notes, and what moves is the loudness."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Beat_(acoustics)"
+}

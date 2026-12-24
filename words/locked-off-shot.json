@@ -1,0 +1,18 @@
+{
+  "word": "Locked-off shot",
+  "say": "LOKT-off shot",
+  "field": "Film",
+  "you_might_say": [
+    "stop the camera from drifting",
+    "keep the camera still",
+    "no zoom, no movement, just the scene",
+    "the camera keeps moving when I don't want it to"
+  ],
+  "meaning": "A shot made with the camera fixed in place and the framing held still.",
+  "use": "Use a locked-off shot of the window. Only the rain moves. Keep the sill aligned with the bottom edge.",
+  "near": {
+    "word": "Dolly in",
+    "note": "A dolly in takes the camera closer to the subject."
+  },
+  "reference": "https://www.studiobinder.com/blog/what-is-a-static-shot-definition/"
+}

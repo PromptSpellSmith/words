@@ -1,0 +1,18 @@
+{
+  "word": "Rubato",
+  "say": "roo-BAH-toh",
+  "field": "Music",
+  "you_might_say": [
+    "it sounds like a robot is playing the piano",
+    "let the timing breathe",
+    "play it less strictly on the beat",
+    "slow down on the high note, then catch up"
+  ],
+  "meaning": "Expressive give and take in the timing of a phrase.",
+  "use": "Play the last line with a little rubato. Linger on the high note and ease back into tempo by the cadence.",
+  "near": {
+    "word": "Accelerando",
+    "note": "An accelerando is a gradual increase in speed."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/rubato"
+}

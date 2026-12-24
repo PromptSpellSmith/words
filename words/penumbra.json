@@ -1,0 +1,18 @@
+{
+  "word": "Penumbra",
+  "say": "puh-NUM-bruh",
+  "field": "Light",
+  "you_might_say": [
+    "the edge of the shadow is too hard",
+    "make the shadow fade out at the edges",
+    "soft shadow edges",
+    "shadows look cut out with scissors"
+  ],
+  "meaning": "The softer, partly shaded area around a full shadow.",
+  "use": "Light the pear with a broad window so a wide penumbra softens the shadow on the table.",
+  "near": {
+    "word": "Umbra",
+    "note": "The umbra is the region of full shadow."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/penumbra"
+}

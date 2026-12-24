@@ -1,0 +1,18 @@
+{
+  "word": "Diegetic sound",
+  "say": "dye-uh-JET-ik sound",
+  "field": "Sound",
+  "you_might_say": [
+    "the music should come from the radio in the room",
+    "sound the characters can hear",
+    "make the song part of the scene",
+    "the music is in the story, not on top of it"
+  ],
+  "meaning": "Audio that belongs to the world of the story.",
+  "use": "Keep the waltz diegetic. As the door shuts, muffle the music from the next room.",
+  "near": {
+    "word": "Underscore",
+    "note": "An underscore is music placed under a scene for the audience."
+  },
+  "reference": "https://www.studiobinder.com/blog/what-is-diegetic-sound/"
+}

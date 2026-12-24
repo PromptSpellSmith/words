@@ -1,0 +1,18 @@
+{
+  "word": "Hysteresis",
+  "say": "his-tuh-REE-sis",
+  "field": "Interaction",
+  "you_might_say": [
+    "it flickers between two states",
+    "the header keeps showing and hiding when I scroll a little",
+    "it switches back and forth at the limit",
+    "the heater turns on and off every second"
+  ],
+  "meaning": "Use different thresholds for switching on and off so small fluctuations do not keep flipping a state.",
+  "use": "Add hysteresis to the sticky header. Hide it after 24 pixels down and reveal it only after 12 pixels back up.",
+  "near": {
+    "word": "Debouncing",
+    "note": "Debouncing waits for activity to settle over time."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/hysteresis"
+}

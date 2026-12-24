@@ -1,0 +1,18 @@
+{
+  "word": "Heisenbug",
+  "say": "HY-zen-bug",
+  "field": "Programming",
+  "you_might_say": [
+    "the bug disappears when I add a log",
+    "it only breaks when I'm not looking",
+    "works fine in the debugger",
+    "can't reproduce it once I start debugging"
+  ],
+  "meaning": "A bug whose behavior changes when you try to observe it.",
+  "use": "Treat this as a possible Heisenbug. Replay the same event order with and without a pause. Record any change.",
+  "near": {
+    "word": "Race condition",
+    "note": "A race depends on event order. It can be the cause of a Heisenbug, but the terms describe different evidence."
+  },
+  "reference": "https://www.joa-ebert.com/posts/2015-04-13-hunting-a-javascript-heisenbug/"
+}

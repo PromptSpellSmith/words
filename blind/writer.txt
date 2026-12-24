@@ -1,0 +1,5 @@
+Below are words with their field and meaning. For each one, write two different things that someone might say when they have that problem or want that effect and don't know the word for it. They are talking to a coding agent, a designer, a photographer or a musician.
+
+Everyday speech, 4 to 12 words each. Don't use the word itself, any part of it, or another technical term. Don't copy the meaning.
+
+Answer with only a JSON object. Each key is the word exactly as written, each value is an array of two strings.

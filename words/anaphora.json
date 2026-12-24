@@ -1,0 +1,17 @@
+{
+  "word": "Anaphora",
+  "say": "uh-NAF-er-uh",
+  "field": "Writing",
+  "you_might_say": [
+    "start every sentence with the same words",
+    "like I have a dream",
+    "repeat the opening of each line for rhythm"
+  ],
+  "meaning": "Repeating words at the start of successive phrases or sentences.",
+  "use": "Use anaphora. Start each of the three memories with “On that train” and make the last one half as long.",
+  "near": {
+    "word": "Epistrophe",
+    "note": "Epistrophe repeats words at the end."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/anaphora"
+}

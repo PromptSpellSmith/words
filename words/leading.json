@@ -1,0 +1,18 @@
+{
+  "word": "Leading",
+  "say": "LED-ing",
+  "field": "Typography",
+  "you_might_say": [
+    "the lines of text are too close together",
+    "the paragraph is hard to read, open it up",
+    "more space between the lines",
+    "text looks cramped from top to bottom"
+  ],
+  "meaning": "The vertical spacing between lines of type.",
+  "use": "Increase leading in the caption from 18 to 22 pixels. Keep the type at 15 pixels.",
+  "near": {
+    "word": "Kerning",
+    "note": "Kerning is spacing between particular letter pairs."
+  },
+  "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/line-height"
+}

@@ -1,0 +1,17 @@
+{
+  "word": "Day for night",
+  "say": "day fer nyt",
+  "field": "Film",
+  "you_might_say": [
+    "shoot it at noon but make it look like night",
+    "fake night",
+    "darken the daylight scene into moonlight"
+  ],
+  "meaning": "Filming in daylight and making it look like night.",
+  "use": "Grade the beach day for night: dark blue, silver on the waves, no visible sun.",
+  "near": {
+    "word": "Blue hour",
+    "note": "Blue hour is a real time of day, and it is brighter."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Day_for_night"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "Low-key lighting",
+  "say": "LOH-kee LY-ting",
+  "field": "Light",
+  "you_might_say": [
+    "make it dark and moody",
+    "mostly black, with a bit of the face lit",
+    "film noir mood",
+    "too bright for a thriller"
+  ],
+  "meaning": "Lighting that keeps most of the frame dark and lets a small part be seen.",
+  "use": "Use low-key lighting. Let the desk lamp show her hands and the letter, and leave the room in shadow.",
+  "near": {
+    "word": "Chiaroscuro",
+    "note": "Chiaroscuro models a form with light and dark. Low-key describes how much of the frame stays dark."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Low-key_lighting"
+}

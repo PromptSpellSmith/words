@@ -1,0 +1,18 @@
+{
+  "word": "Caustics",
+  "say": "KAW-stiks",
+  "field": "Light",
+  "you_might_say": [
+    "the wavy light at the bottom of a pool",
+    "light dancing through a glass of water",
+    "bright squiggles under the water",
+    "the glass should throw patterns of light on the table"
+  ],
+  "meaning": "Bright patterns made when reflected or refracted rays gather together.",
+  "use": "Project wavering caustics from the water onto the pale tile beneath it. Keep the surrounding light soft.",
+  "near": {
+    "word": "Ripples",
+    "note": "Ripples are surface waves that can produce those patterns."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Caustic_(optics)"
+}

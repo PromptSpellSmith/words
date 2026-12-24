@@ -1,0 +1,18 @@
+{
+  "word": "Blue hour",
+  "say": "bloo OW-er",
+  "field": "Light",
+  "you_might_say": [
+    "right after sunset when everything is blue",
+    "dusk with the streetlights just coming on",
+    "cool light before sunrise",
+    "city at twilight"
+  ],
+  "meaning": "The short time before sunrise or after sunset when the sky lights everything a deep, cool blue.",
+  "use": "Set the harbor at blue hour. Keep the sky deep blue and let one warm window show.",
+  "near": {
+    "word": "Day for night",
+    "note": "Day for night fakes darkness with daylight. Blue hour is a real time of day."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Blue_hour"
+}

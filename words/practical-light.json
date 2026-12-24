@@ -1,0 +1,17 @@
+{
+  "word": "Practical light",
+  "say": "PRAK-tih-kul lyt",
+  "field": "Film",
+  "you_might_say": [
+    "light the scene with the lamp on the desk",
+    "the light should come from something in the room",
+    "use the TV glow as the light",
+    "candles that really light the scene"
+  ],
+  "meaning": "A light source you can see in the shot, such as a lamp, a candle or a screen.",
+  "use": "Light the kitchen with one practical light: the open fridge. Everything past it falls dark.",
+  "near": {
+    "word": "Key light",
+    "note": "A key light is the main light, and it usually stays out of frame."
+  }
+}

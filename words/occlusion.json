@@ -1,0 +1,18 @@
+{
+  "word": "Occlusion",
+  "say": "uh-KLOO-zhun",
+  "field": "Composition",
+  "you_might_say": [
+    "put one thing in front of the other to show depth",
+    "it's hard to tell what is in front",
+    "let the tree hide part of the house",
+    "overlap them so I can see which is closer"
+  ],
+  "meaning": "A nearer form hides all or part of a farther one.",
+  "use": "Use partial occlusion. Let the foreground branch cross the wheel and leave the rider’s face clear.",
+  "near": {
+    "word": "Defocus",
+    "note": "Defocus softens detail without hiding the object."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/occlusion"
+}

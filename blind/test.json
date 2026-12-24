@@ -1,0 +1,282 @@
+{
+ "Acceptance criteria": [
+  "How will we know the new search works?",
+  "Give me a checklist for signing off on this change."
+ ],
+ "Anaphora": [
+  "Can every promise start with ‘We will’?",
+  "Build it up like ‘No more lies, no more excuses.’"
+ ],
+ "Anticipation": [
+  "Can she crouch a little before she jumps?",
+  "Have him pull his fist back before he swings."
+ ],
+ "Beating": [
+  "Why does the sound swell and fade when we play together?",
+  "Those pulses slow down as I turn this peg."
+ ],
+ "Blocking": [
+  "Where should everyone stand when she walks in?",
+  "Have him cross behind her as she sits down."
+ ],
+ "Blue hour": [
+  "Let's catch that deep navy sky behind the streetlights.",
+  "I want that chilly glow just before the sun comes up."
+ ],
+ "Caustics": [
+  "Can we get those dancing squiggles on the pool floor?",
+  "Put a bright little curl in the wineglass’s shadow."
+ ],
+ "Chiaroscuro": [
+  "Use deep shadows to make his muscles stand out.",
+  "I want one cheek glowing and the other nearly black."
+ ],
+ "Color gels": [
+  "Can you clip some blue plastic over that lamp?",
+  "Could we make that lamp shine red without changing bulbs?"
+ ],
+ "Contre-jour": [
+  "Put the sun behind her so only her hair glows.",
+  "I want a dark figure with a thin halo of sunshine."
+ ],
+ "Counterform": [
+  "Can you make the hole in the O rounder?",
+  "The white bit inside the e almost disappears."
+ ],
+ "Counterpoint": [
+  "Could the piano weave its own tune around her singing?",
+  "Can we sing both songs together without them clashing?"
+ ],
+ "Coyote time": [
+  "I’m barely over the edge and I can’t jump anymore.",
+  "Let me jump even if I’ve just stepped into thin air."
+ ],
+ "Dappled light": [
+  "Can we get little spots of sun across her cheeks?",
+  "I want leaf shadows dancing across the picnic blanket."
+ ],
+ "Day for night": [
+  "Can we fake moonlight while the sun's still up?",
+  "We shot this at lunch. Can it look like 2 a.m.?"
+ ],
+ "Debouncing": [
+  "Can search wait till I stop typing for a second?",
+  "Don't recalculate the price till I've stopped changing the quantity."
+ ],
+ "Diegetic sound": [
+  "The music should stop when she unplugs the radio.",
+  "Can the kids hear that knocking too?"
+ ],
+ "Direct flash": [
+  "Give it that harsh, bright look from old party photos.",
+  "I want bright faces with sharp shadows right behind them."
+ ],
+ "Dolly zoom": [
+  "Can the hallway stretch behind her while her face stays put?",
+  "Make the walls rush closer without making him look any bigger."
+ ],
+ "Dovetail": [
+  "Can you make these chapters flow into each other?",
+  "Pick up his story right where hers leaves off."
+ ],
+ "Easing": [
+  "Can the menu slow down as it slides into place?",
+  "Have the car build up speed instead of shooting off."
+ ],
+ "Einstein ring": [
+  "Can those blue streaks join up around the golden galaxy?",
+  "Line up the two galaxies until we get that glowing doughnut."
+ ],
+ "Enjambment": [
+  "Don’t make me take a breath at every line.",
+  "End one line with ‘your’ and start the next with ‘hands’."
+ ],
+ "Fixed timestep": [
+  "Why does my character run faster on my new monitor?",
+  "Can the ball bounce just as high when the picture stutters?"
+ ],
+ "Foil": [
+  "Give her a reckless friend to show how careful she is.",
+  "He'd seem even stingier next to someone who always pays."
+ ],
+ "Foley": [
+  "Can you make each footstep crunch on the gravel?",
+  "I want to hear her jacket rustle when she turns."
+ ],
+ "Foreshortening": [
+  "That finger pointing at me looks way too long.",
+  "Make the kick come straight at us, mostly boot, barely any leg."
+ ],
+ "Glissando": [
+  "Can you make the violin swoop up like a siren?",
+  "Run your thumb down all the white keys."
+ ],
+ "Gobo": [
+  "Can we fake the shadow of blinds on that wall?",
+  "Could we shine a lamp through some star-shaped holes?"
+ ],
+ "Golden hour": [
+  "I want those long shadows and that honey-colored glow.",
+  "Can we catch that first bit of peachy morning sunshine?"
+ ],
+ "Halation": [
+  "Why does that bright window have a fuzzy pink outline?",
+  "Give the headlights a little red glow around the edges."
+ ],
+ "Height function": [
+  "How far above sea level is the spot I clicked?",
+  "I need the ground level wherever I put a fence post."
+ ],
+ "Heisenbug": [
+  "The crash goes away whenever I record my screen.",
+  "It works fine whenever I make it show each step."
+ ],
+ "High-key lighting": [
+  "I want that bright, airy look from skincare ads.",
+  "Can we go almost all white with barely any shadows?"
+ ],
+ "Hitstop": [
+  "When my punch connects, hold everything still for a heartbeat.",
+  "Give the whole game a tiny pause with each sword blow."
+ ],
+ "Hysteresis": [
+  "The screen keeps flipping between light and dark at dusk.",
+  "Start the fan at eighty, but keep it running till seventy."
+ ],
+ "Idempotence": [
+  "If I hit Pay twice, only charge me once.",
+  "Uploading the same list again shouldn't add everyone twice."
+ ],
+ "Inverse kinematics": [
+  "Can I drag the wrist and have the arm follow?",
+  "Keep her feet planted while I move her hips."
+ ],
+ "Jump buffering": [
+  "I press just before I land and nothing happens.",
+  "Let me tap early and hop the instant I land."
+ ],
+ "Kerning": [
+  "The A and V in SAVE look too far apart.",
+  "Can you nudge the o closer to the T?"
+ ],
+ "Leading": [
+  "The g's are touching the words underneath them.",
+  "Can you bring the lines a little closer together?"
+ ],
+ "Locked-off shot": [
+  "Don't follow the car. Let it leave the picture.",
+  "Keep the skyline perfectly still while the clouds race past."
+ ],
+ "Low-key lighting": [
+  "Can his face barely peek out of the darkness?",
+  "Leave everything black except the edge of her face."
+ ],
+ "Match cut": [
+  "Go straight from the full moon to a clock face.",
+  "Can she start a twirl at six and finish it at sixty?"
+ ],
+ "Moiré": [
+  "Why are there rainbow waves on his striped shirt?",
+  "Those tiny checks turn into big ripples when I zoom out."
+ ],
+ "Negative space": [
+  "Leave more empty sky above her head.",
+  "Give the logo a bit more room to breathe."
+ ],
+ "Occlusion": [
+  "Why can I see his shoes through the sofa?",
+  "Tuck half the moon behind that chimney."
+ ],
+ "Ostinato": [
+  "Keep playing that little tune over and over while I sing.",
+  "Can the drums keep doing that even when the tune changes?"
+ ],
+ "Panning": [
+  "Keep the cyclist sharp and let the trees streak past.",
+  "Can you turn with the car as it races by?"
+ ],
+ "Parallax": [
+  "Make the hills drift by slower than the trees.",
+  "When I tilt my phone, let me peek behind the cards."
+ ],
+ "Penumbra": [
+  "Can you make the shadow fuzzy around the edges?",
+  "His shadow looks like it was cut out of paper."
+ ],
+ "Phone-wire AA": [
+  "Those power lines turn into dots when I back up.",
+  "Can the bridge cables get fainter without disappearing in patches?"
+ ],
+ "Phyllotaxis": [
+  "Put the leaves in pairs, one on each side.",
+  "Make the seeds swirl like the middle of a sunflower."
+ ],
+ "Poisson disc sampling": [
+  "Can we scatter the trees without any rows or clumps?",
+  "Give each dot some elbow room without lining them up."
+ ],
+ "Practical light": [
+  "Keep the lamp that's casting his shadow in the picture.",
+  "Can we see the TV that's turning their faces blue?"
+ ],
+ "Prism": [
+  "What's that little glass triangle that makes rainbows?",
+  "Can you throw a thin rainbow across her eyes?"
+ ],
+ "Proportion": [
+  "Her head looks too big for her shoulders.",
+  "Can we have more sky and less beach?"
+ ],
+ "Race condition": [
+  "Sometimes my old search results replace the new ones.",
+  "If two people grab the last seat together, both get it."
+ ],
+ "Rim light": [
+  "Could the sun trace a golden outline around her curls?",
+  "His black coat disappears into the dark. Can the edges glow?"
+ ],
+ "Rubato": [
+  "Can you linger on that note, then catch up?",
+  "Don't play it so evenly. Let the sad bits linger."
+ ],
+ "Sfumato": [
+  "Let the shadows on her cheeks melt into the light.",
+  "Her nose looks drawn on. Lose that hard line."
+ ],
+ "Silhouette": [
+  "Make the trees look like black paper cutouts against the sunset.",
+  "Could I recognize that bird if you colored it solid black?"
+ ],
+ "Snoot": [
+  "Could you shine the light through a paper towel roll?",
+  "I want a little circle of light just around the ring."
+ ],
+ "Staging": [
+  "I missed her wink because the dog caught my eye.",
+  "Turn him sideways so we can see him cross his fingers."
+ ],
+ "Tracking": [
+  "The whole title feels cramped. Give each letter some room.",
+  "Bring the letters a bit closer throughout this paragraph."
+ ],
+ "Tunnelling": [
+  "Slow shots hit the wall, but fast ones sail through.",
+  "I keep falling through the floor after really long drops."
+ ],
+ "Underlighting": [
+  "Make his nose cast a shadow toward his forehead.",
+  "Let the glowing book in her lap brighten her face."
+ ],
+ "Vernacular": [
+  "Make it sound like folks around here actually talk.",
+  "Back home we’d say ‘y’all’ right there."
+ ],
+ "Volumetric light": [
+  "I want those dusty sunbeams you see in old barns.",
+  "Can we see the whole beam cutting through the fog?"
+ ],
+ "Whip pan": [
+  "Swing from her face to his in a blur.",
+  "Make the room streak past as we turn toward the scream."
+ ]
+}

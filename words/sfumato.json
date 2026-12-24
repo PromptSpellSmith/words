@@ -1,0 +1,18 @@
+{
+  "word": "Sfumato",
+  "say": "sfoo-MAH-toh",
+  "field": "Painting",
+  "you_might_say": [
+    "blend the face so there are no outlines",
+    "smoky soft transitions like the Mona Lisa",
+    "no hard edges in the skin",
+    "edges that melt into shadow"
+  ],
+  "meaning": "Blending tones so gently that edges seem to dissolve.",
+  "use": "Use sfumato where the cheek turns into shadow. Keep the tiny reflection in the eye crisp.",
+  "near": {
+    "word": "Hatching",
+    "note": "Hatching builds tone from visible lines."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/sfumato"
+}

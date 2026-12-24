@@ -1,0 +1,17 @@
+{
+  "word": "Whip pan",
+  "say": "wip pan",
+  "field": "Film",
+  "you_might_say": [
+    "swing the camera so fast that it blurs",
+    "a fast blurry move between two shots",
+    "jerk the camera over to the other person"
+  ],
+  "meaning": "A pan so fast that the picture smears between its start and its end.",
+  "use": "Whip pan from the ringing phone to the empty chair. Land hard and hold still for one second.",
+  "near": {
+    "word": "Panning",
+    "note": "An ordinary pan lets you see what it passes. A whip pan hides it."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Whip_pan"
+}

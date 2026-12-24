@@ -1,0 +1,18 @@
+{
+  "word": "High-key lighting",
+  "say": "HY kee LY-ting",
+  "field": "Light",
+  "you_might_say": [
+    "bright and cheerful with hardly any shadows",
+    "like a toothpaste ad",
+    "clean white product photo",
+    "light and airy look"
+  ],
+  "meaning": "Bright, even light with very little shadow and low contrast.",
+  "use": "Use high-key lighting for the bottle: white background, soft light from every side, almost no shadow.",
+  "near": {
+    "word": "Low-key lighting",
+    "note": "Low-key lighting keeps most of the frame in shadow."
+  },
+  "reference": "https://en.wikipedia.org/wiki/High-key_lighting"
+}

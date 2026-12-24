@@ -1,0 +1,18 @@
+{
+  "word": "Golden hour",
+  "say": "GOHL-dun OW-er",
+  "field": "Light",
+  "you_might_say": [
+    "warm light just before sunset",
+    "soft low sun",
+    "make it look like a summer evening",
+    "long shadows and orange light"
+  ],
+  "meaning": "The time just after sunrise or before sunset, when sunlight is low, warm and soft.",
+  "use": "Photograph the bakery at golden hour. Let the low sun come down the street and catch the flour in the air.",
+  "near": {
+    "word": "Blue hour",
+    "note": "Blue hour comes when the sun is below the horizon and the light turns cool."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Golden_hour_(photography)"
+}

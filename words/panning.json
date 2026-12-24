@@ -1,0 +1,18 @@
+{
+  "word": "Panning",
+  "say": "PAN-ing",
+  "field": "Photography",
+  "you_might_say": [
+    "make it look fast",
+    "keep the subject sharp and blur the background sideways",
+    "follow the car with the camera",
+    "streaky background, sharp rider"
+  ],
+  "meaning": "Turning a camera horizontally. In a tracking shot, you turn to follow the subject.",
+  "use": "Pan with the cyclist. Keep her helmet sharp and let the track stretch into streaks behind her.",
+  "near": {
+    "word": "Tracking",
+    "note": "A tracking move carries the camera through space alongside its subject."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/panning"
+}

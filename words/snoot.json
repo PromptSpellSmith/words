@@ -1,0 +1,18 @@
+{
+  "word": "Snoot",
+  "say": "snoot",
+  "field": "Light",
+  "you_might_say": [
+    "a small circle of light on just the ring",
+    "light only the face and nothing else",
+    "a tight pool of light on the table",
+    "keep the light from spilling everywhere"
+  ],
+  "meaning": "A tube on a lamp that narrows its beam to a small circle.",
+  "use": "Use a snoot on the ring box so one small circle of light holds it and the desk stays black.",
+  "near": {
+    "word": "Gobo",
+    "note": "A gobo cuts a pattern into the light. A snoot only narrows it."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Snoot"
+}

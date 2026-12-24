@@ -1,0 +1,18 @@
+{
+  "word": "Jump buffering",
+  "say": "jump BUH-fer-ing",
+  "field": "Game design",
+  "you_might_say": [
+    "I pressed jump just before landing and nothing happened",
+    "the game eats my jump",
+    "it ignores my button when I press too early",
+    "jump again the moment I land"
+  ],
+  "meaning": "Remembering a jump pressed a little early and using it when the player can jump.",
+  "use": "Buffer a jump pressed up to 80 ms before landing. Consume it on contact, then clear the buffer.",
+  "near": {
+    "word": "Coyote time",
+    "note": "Coyote time forgives a late press after leaving a surface."
+  },
+  "reference": "https://gmtk.itch.io/platformer-toolkit/devlog/395523/behind-the-code"
+}

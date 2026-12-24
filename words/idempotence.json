@@ -1,0 +1,18 @@
+{
+  "word": "Idempotence",
+  "say": "EYE-duhm-poh-tens",
+  "field": "Programming",
+  "you_might_say": [
+    "don't charge them twice if they click twice",
+    "make it safe to retry",
+    "running the script again breaks things",
+    "the same request came in twice and made two orders"
+  ],
+  "meaning": "Repeating an operation has the same intended effect as doing it once.",
+  "use": "Test the import for idempotence. Replay the same three records and check that the second pass adds no rows.",
+  "near": {
+    "word": "Caching",
+    "note": "A cache keeps a result for reuse. That alone does not make a write safe to repeat."
+  },
+  "reference": "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent"
+}

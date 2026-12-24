@@ -1,0 +1,18 @@
+{
+  "word": "Gobo",
+  "say": "GOH-boh",
+  "field": "Light",
+  "you_might_say": [
+    "shadows of window blinds on the wall",
+    "throw a leaf pattern onto the background",
+    "light through a pattern",
+    "break up the flat light on the wall"
+  ],
+  "meaning": "A cut-out placed in front of a light so its shadow makes a pattern.",
+  "use": "Shine the key light through a gobo cut like leaves, so broken shade moves across the wall behind him.",
+  "near": {
+    "word": "Softbox",
+    "note": "A softbox spreads light evenly. A gobo breaks it into a shape."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Gobo_(lighting)"
+}

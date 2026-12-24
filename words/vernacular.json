@@ -1,0 +1,18 @@
+{
+  "word": "Vernacular",
+  "say": "ver-NAK-yuh-ler",
+  "field": "Writing",
+  "you_might_say": [
+    "make the dialogue sound like people from there",
+    "she talks like a textbook",
+    "write it the way locals speak",
+    "too formal for a street vendor"
+  ],
+  "meaning": "The ordinary language of a place or community.",
+  "use": "Rewrite the directions in the crew’s own vernacular. Keep the terms from the attached shift notes and invent no slang.",
+  "near": {
+    "word": "Formal register",
+    "note": "A formal register follows the conventions of a more ceremonious situation."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/vernacular"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "Staging",
+  "say": "STAY-jing",
+  "field": "Animation",
+  "you_might_say": [
+    "I can't tell what's important in this scene",
+    "I missed the joke because I was looking elsewhere",
+    "make the action clear at a glance",
+    "too many things move at once"
+  ],
+  "meaning": "Arranging action, pose and framing so the important idea reads clearly.",
+  "use": "Stage the jump against open sky. Keep every branch away from the landing point.",
+  "near": {
+    "word": "Timing",
+    "note": "Timing controls how long each action takes."
+  },
+  "reference": "https://www.adobe.com/uk/creativecloud/animation/discover/principles-of-animation.html"
+}

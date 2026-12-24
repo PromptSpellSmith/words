@@ -1,0 +1,17 @@
+{
+  "word": "Height function",
+  "field": "3D",
+  "you_might_say": [
+    "the car floats above the road",
+    "things sink into the hills",
+    "the grass and the ground don't agree on where the ground is",
+    "where is the ground at this point"
+  ],
+  "meaning": "One rule that gives the height of the ground at any point.",
+  "use": "Write one height function for the island. The ground, the trees and the houses all ask it how high they stand, so nothing floats and nothing sinks.",
+  "near": {
+    "word": "Heightmap",
+    "note": "A heightmap stores the heights in a picture. A height function works them out."
+  },
+  "reference": "https://iquilezles.org/articles/terrainmarching/"
+}

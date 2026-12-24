@@ -1,0 +1,18 @@
+{
+  "word": "Direct flash",
+  "say": "dih-REKT flash",
+  "field": "Photography",
+  "you_might_say": [
+    "party photo look",
+    "that harsh snapshot look from a disposable camera",
+    "paparazzi photo",
+    "flat bright face with a hard shadow behind it"
+  ],
+  "meaning": "Flash fired straight from the camera, which gives a flat, bright subject and a hard shadow close behind it.",
+  "use": "Shoot the wedding table with direct flash. Hard shadows, bright plates, a dark room behind.",
+  "near": {
+    "word": "Bounce flash",
+    "note": "Bounced off a ceiling or wall first, flash turns soft."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Flash_(photography)"
+}

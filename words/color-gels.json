@@ -1,0 +1,18 @@
+{
+  "word": "Color gels",
+  "say": "KUL-er jelz",
+  "field": "Light",
+  "you_might_say": [
+    "pink light on one side, blue on the other",
+    "light the room like a nightclub",
+    "make the lamp red",
+    "colored light from two sides"
+  ],
+  "meaning": "Clear colored sheets placed over lamps to tint their light.",
+  "use": "Put color gels on two lamps, orange from the left and teal from the right, and let them mix on her jacket.",
+  "near": {
+    "word": "Color grading",
+    "note": "Grading changes color after the shot. Gels color the light in the room."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Color_gel"
+}

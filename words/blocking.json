@@ -1,0 +1,17 @@
+{
+  "word": "Blocking",
+  "say": "BLOK-ing",
+  "field": "Film",
+  "you_might_say": [
+    "the actors just stand there and talk",
+    "who stands where and when they move",
+    "plan how the characters move around the room"
+  ],
+  "meaning": "The planned positions and movements of performers in a scene.",
+  "use": "Block the scene so the two actors trade places just as the conversation changes direction. Keep the camera fixed.",
+  "near": {
+    "word": "Framing",
+    "note": "Framing chooses what appears within the picture’s edges."
+  },
+  "reference": "https://www.studiobinder.com/blog/blocking-and-staging-scenes/"
+}

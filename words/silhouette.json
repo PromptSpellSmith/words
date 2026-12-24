@@ -1,0 +1,18 @@
+{
+  "word": "Silhouette",
+  "say": "sil-uh-WET",
+  "field": "Drawing",
+  "you_might_say": [
+    "I should recognize him from his outline alone",
+    "fill it in with black and see if it still reads",
+    "the character isn't recognizable from far away",
+    "just the shape, no details"
+  ],
+  "meaning": "The outline of a subject seen as a single shape.",
+  "use": "Show the rabbit as a silhouette. Leave a sliver of sky between the ears so the pose reads at 24 pixels.",
+  "near": {
+    "word": "Contour line",
+    "note": "A contour line traces an edge. It need not fill the enclosed area."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/silhouette"
+}

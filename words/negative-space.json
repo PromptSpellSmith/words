@@ -1,0 +1,18 @@
+{
+  "word": "Negative space",
+  "say": "NEG-uh-tiv space",
+  "field": "Composition",
+  "you_might_say": [
+    "it feels crowded",
+    "give it room to breathe",
+    "too much going on around the subject",
+    "make the empty part mean something"
+  ],
+  "meaning": "The area around and between the shapes you notice first.",
+  "use": "Leave enough negative space between the two profiles for a vase to appear.",
+  "near": {
+    "word": "Margin",
+    "note": "A margin is the space set aside at an outer edge."
+  },
+  "reference": "https://www.adobe.com/creativecloud/photography/discover/negative-space-photography.html"
+}

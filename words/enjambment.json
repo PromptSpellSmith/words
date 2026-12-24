@@ -1,0 +1,17 @@
+{
+  "word": "Enjambment",
+  "say": "en-JAM-ment",
+  "field": "Poetry",
+  "you_might_say": [
+    "let the sentence run over the end of the line",
+    "every line of the poem stops dead",
+    "the poem reads like a list of sentences"
+  ],
+  "meaning": "A sentence keeps going across a line break without a stopping point.",
+  "use": "Use enjambment to keep the reader moving. End the first line on the verb and let its object begin the next.",
+  "near": {
+    "word": "End stop",
+    "note": "An end-stopped line reaches a grammatical pause at its end."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/enjambment"
+}

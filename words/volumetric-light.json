@@ -1,0 +1,18 @@
+{
+  "word": "Volumetric light",
+  "say": "vol-yoo-MET-rik lyt",
+  "field": "Light",
+  "you_might_say": [
+    "beams of light through dust",
+    "sunbeams through the trees",
+    "make the light rays visible in the fog",
+    "god rays"
+  ],
+  "meaning": "Light you can see in the air because haze, dust or water scatters it.",
+  "use": "Send one shaft of volumetric light through the barn door. Let the dust show the beam, and keep the corners dark.",
+  "near": {
+    "word": "Lens flare",
+    "note": "A flare happens inside the lens. Volumetric light is part of the scene."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Volumetric_lighting"
+}

@@ -1,0 +1,17 @@
+{
+  "word": "Foil",
+  "say": "foyl",
+  "field": "Writing",
+  "you_might_say": [
+    "a character who shows how different she is",
+    "a friend who is the opposite of the hero",
+    "someone to make his good side visible"
+  ],
+  "meaning": "A character whose differences bring out a trait in someone else.",
+  "use": "Give the cautious guide an impulsive foil. Show the contrast through what each packs for the same hike.",
+  "near": {
+    "word": "Antagonist",
+    "note": "An antagonist opposes the protagonist’s goal. A foil can be an ally."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/foil"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "Foreshortening",
+  "say": "for-SHOR-tuh-ning",
+  "field": "Drawing",
+  "you_might_say": [
+    "the arm pointing at me looks wrong",
+    "make the fist come toward the viewer",
+    "draw the leg as it points at the camera",
+    "the hand looks stuck on, not reaching out"
+  ],
+  "meaning": "A form looks shorter because it points toward or away from you.",
+  "use": "Emphasize foreshortening in the reaching arm. Make the fingertips loom large and overlap the wrist.",
+  "near": {
+    "word": "Cropping",
+    "note": "Cropping trims the bounds of the image."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/foreshortening"
+}

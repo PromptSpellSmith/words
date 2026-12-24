@@ -1,0 +1,18 @@
+{
+  "word": "Debouncing",
+  "say": "dee-BOWN-sing",
+  "field": "Programming",
+  "you_might_say": [
+    "it searches on every key I press",
+    "wait until they stop typing",
+    "the resize handler fires a hundred times",
+    "one button press counts as three"
+  ],
+  "meaning": "Waiting for a quiet interval after a burst of events before acting.",
+  "use": "Debounce search by 180 ms. Invalidate old results on each keystroke, even while waiting to fetch.",
+  "near": {
+    "word": "Throttling",
+    "note": "Throttling limits frequency even during continuous activity."
+  },
+  "reference": "https://developer.mozilla.org/en-US/docs/Glossary/Debounce"
+}

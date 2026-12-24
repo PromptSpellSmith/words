@@ -1,0 +1,18 @@
+{
+  "word": "Hitstop",
+  "say": "HIT-stop",
+  "field": "Game design",
+  "you_might_say": [
+    "the hit has no weight",
+    "punches feel like hitting air",
+    "make the sword feel heavy when it connects",
+    "combat feels floaty"
+  ],
+  "meaning": "Freezing the action for a few frames when a hit lands, so it feels heavy.",
+  "use": "Add 60 ms of hitstop when the hammer connects. Freeze both characters, keep the dust moving, then let the knockback go.",
+  "near": {
+    "word": "Screen shake",
+    "note": "Shake moves the camera. Hitstop holds time still."
+  },
+  "reference": "https://critpoints.net/2017/05/17/hitstophitfreezehitlaghitpausehitshit/"
+}

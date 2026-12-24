@@ -1,0 +1,17 @@
+{
+  "word": "Ostinato",
+  "say": "oss-tih-NAH-toh",
+  "field": "Music",
+  "you_might_say": [
+    "a little phrase that keeps repeating underneath",
+    "the same few notes over and over while the rest changes",
+    "a looping riff that drives the track"
+  ],
+  "meaning": "A short musical pattern repeated while other parts change.",
+  "use": "Keep a four-note ostinato in the low strings while the melody climbs above it.",
+  "near": {
+    "word": "Drone",
+    "note": "A drone sustains or repeats a tone or chord as a foundation."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/ostinato"
+}

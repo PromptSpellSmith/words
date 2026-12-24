@@ -1,0 +1,17 @@
+{
+  "word": "Underlighting",
+  "say": "UN-der-ly-ting",
+  "field": "Light",
+  "you_might_say": [
+    "like someone holding a torch under their chin",
+    "campfire ghost story light",
+    "light the face from below",
+    "make her look sinister"
+  ],
+  "meaning": "Light from below the subject, which throws its shadows upward.",
+  "use": "Use underlighting on the puppet's face, one hard lamp below the chin, so the shadows climb.",
+  "near": {
+    "word": "Rim light",
+    "note": "A rim light comes from behind and draws an edge."
+  }
+}

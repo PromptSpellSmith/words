@@ -1,0 +1,18 @@
+{
+  "word": "Tracking",
+  "say": "TRAK-ing",
+  "field": "Typography",
+  "you_might_say": [
+    "spread the letters of the heading out",
+    "all the letters are too tight",
+    "add space between every letter in the small caps",
+    "the capitals feel squeezed"
+  ],
+  "meaning": "An overall spacing adjustment across a range of letters.",
+  "use": "Add a little tracking to the all-caps labels. Leave the paragraphs and individual pair corrections alone.",
+  "near": {
+    "word": "Kerning",
+    "note": "Kerning corrects the spacing of a particular pair."
+  },
+  "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing"
+}

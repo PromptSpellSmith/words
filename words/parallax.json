@@ -1,0 +1,18 @@
+{
+  "word": "Parallax",
+  "say": "PAIR-uh-laks",
+  "field": "Motion",
+  "you_might_say": [
+    "the background should move slower than the front",
+    "give the scrolling some depth",
+    "layers that move at different speeds",
+    "it feels flat when I move sideways"
+  ],
+  "meaning": "A shift in the apparent position of one thing against another as you move.",
+  "use": "Move the camera sideways. Let the fence rush past while the hills barely drift. Use parallax to show the distance.",
+  "near": {
+    "word": "Motion blur",
+    "note": "Blur smears an image during an exposure. It can accompany parallax."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/parallax"
+}

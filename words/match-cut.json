@@ -1,0 +1,18 @@
+{
+  "word": "Match cut",
+  "say": "match cut",
+  "field": "Editing",
+  "you_might_say": [
+    "cut from one round thing to another",
+    "turn the bone into a spaceship",
+    "connect two scenes through the same shape",
+    "jump to the next scene without it feeling like a jump"
+  ],
+  "meaning": "A cut that connects shots through a shared shape, movement or sound.",
+  "use": "Match cut from the spinning white wheel to the full moon. Keep the two circles the same size and position.",
+  "near": {
+    "word": "Dissolve",
+    "note": "A dissolve blends images for a time as one replaces the other."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Match_cut"
+}

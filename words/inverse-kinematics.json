@@ -1,0 +1,18 @@
+{
+  "word": "Inverse kinematics",
+  "say": "in-VURSS kin-uh-MAT-iks",
+  "field": "Animation",
+  "you_might_say": [
+    "the feet slide on the ground",
+    "his feet float above the stairs",
+    "make the hand reach the door handle",
+    "the knees should bend to follow the pedals"
+  ],
+  "meaning": "You say where the foot or hand goes, and the knee or elbow works itself out.",
+  "use": "Both feet stay on the pedals all the way round. Solve the knees with inverse kinematics so they bend forward, and make the legs long enough to reach the lowest pedal.",
+  "near": {
+    "word": "Forward kinematics",
+    "note": "Forward kinematics goes the other way. You set every joint, and the foot ends up where it ends up."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Inverse_kinematics"
+}

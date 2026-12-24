@@ -1,0 +1,18 @@
+{
+  "word": "Tunnelling",
+  "say": "TUN-uh-ling",
+  "field": "Game design",
+  "you_might_say": [
+    "the ball flies through the wall",
+    "bullets go through thin walls",
+    "fast objects skip the collision",
+    "he falls through the floor when he falls too fast"
+  ],
+  "meaning": "When something moves so fast that it passes through a wall between two pictures, so the game never sees them touch.",
+  "use": "The ball is tunnelling through the thin walls. Check its whole path in each frame, not only where it lands, and allow for its radius. Keep its speed the same.",
+  "near": {
+    "word": "Continuous collision detection",
+    "note": "That is the cure: it follows the whole path of a moving thing and finds the first moment it touches something."
+  },
+  "reference": "https://box2d.org/documentation/md_simulation.html"
+}

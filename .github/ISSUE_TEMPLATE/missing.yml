@@ -1,0 +1,16 @@
+name: There must be a word for this
+description: You know what you want, or what's wrong, and not what it's called
+body:
+  - type: input
+    id: said
+    attributes:
+      label: What would you say?
+      description: Just as you'd say it to a friend, or to an agent.
+      placeholder: the light should come through the window in stripes
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where have you seen it?
+      description: A film, a game, a website, a song. A link helps.

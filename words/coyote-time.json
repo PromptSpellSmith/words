@@ -1,0 +1,18 @@
+{
+  "word": "Coyote time",
+  "say": "ky-OH-tee time",
+  "field": "Game design",
+  "you_might_say": [
+    "the jump feels unfair",
+    "I pressed jump but he fell off the ledge",
+    "make jumping at the edge more forgiving",
+    "I was still on the platform when I jumped"
+  ],
+  "meaning": "A brief chance to jump after walking off a ledge.",
+  "use": "Add 100 ms of coyote time after the player runs off a ledge. Allow one jump before landing.",
+  "near": {
+    "word": "Jump buffering",
+    "note": "A buffer remembers an early press until a jump becomes possible."
+  },
+  "reference": "https://diesoft.games/2022/06/27/game-feel-niceties.html"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "Proportion",
+  "say": "pruh-POR-shun",
+  "field": "Composition",
+  "you_might_say": [
+    "the colors fight each other",
+    "too much of the accent color",
+    "one of these should dominate",
+    "the sizes feel off next to each other"
+  ],
+  "meaning": "How the size or amount of one part relates to another.",
+  "use": "Keep the two swatches. Change their proportions so blue fills 95% and yellow forms one narrow band.",
+  "near": {
+    "word": "Saturation",
+    "note": "Saturation changes how intense the color looks at a given hue and lightness."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/proportion"
+}

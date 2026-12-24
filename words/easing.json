@@ -1,0 +1,18 @@
+{
+  "word": "Easing",
+  "say": "EE-zing",
+  "field": "Motion",
+  "you_might_say": [
+    "the animation feels mechanical",
+    "it starts and stops too abruptly",
+    "make the movement start fast and settle",
+    "the panel slides at one constant speed"
+  ],
+  "meaning": "How the rate of change varies over the course of a movement.",
+  "use": "Use ease-out easing for the drawer. Start quickly and slow as it settles into position.",
+  "near": {
+    "word": "Delay",
+    "note": "A delay changes when a movement starts."
+  },
+  "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function"
+}

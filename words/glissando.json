@@ -1,0 +1,17 @@
+{
+  "word": "Glissando",
+  "say": "glih-SAHN-doh",
+  "field": "Music",
+  "you_might_say": [
+    "slide from one note to the next",
+    "run a finger down the piano keys",
+    "the note should swoop up"
+  ],
+  "meaning": "A glide from one pitch to another.",
+  "use": "Add a short upward glissando as the lid opens. End on a single clear note.",
+  "near": {
+    "word": "Crescendo",
+    "note": "A crescendo increases loudness."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/glissando"
+}

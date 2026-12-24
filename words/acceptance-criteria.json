@@ -1,0 +1,18 @@
+{
+  "word": "Acceptance criteria",
+  "say": "ak-SEP-tuns kry-TEER-ee-uh",
+  "field": "Programming",
+  "you_might_say": [
+    "how do we know it's done",
+    "the agent says it's finished but it isn't",
+    "a list of things that must be true before you stop",
+    "define done"
+  ],
+  "meaning": "The checks a piece of work must pass before anyone calls it done.",
+  "use": "Before you start, write five acceptance criteria I can answer yes or no. Finish only when all five are yes, and show me the evidence for each.",
+  "near": {
+    "word": "Requirements",
+    "note": "Requirements say what to build. Acceptance criteria say how we will know it was built."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Acceptance_testing"
+}

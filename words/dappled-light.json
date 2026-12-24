@@ -1,0 +1,18 @@
+{
+  "word": "Dappled light",
+  "say": "DAP-uld lyt",
+  "field": "Light",
+  "you_might_say": [
+    "light through leaves",
+    "spots of sun on the picnic blanket",
+    "patches of sunlight under a tree",
+    "forest floor light"
+  ],
+  "meaning": "Patches of sun and shade, as when light falls through leaves.",
+  "use": "Let dappled light move over the open book, as if she were reading under an oak.",
+  "near": {
+    "word": "Gobo",
+    "note": "A gobo makes a pattern on purpose, and it can copy leaves indoors."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Komorebi"
+}

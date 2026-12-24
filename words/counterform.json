@@ -1,0 +1,18 @@
+{
+  "word": "Counterform",
+  "say": "KOWN-ter-form",
+  "field": "Typography",
+  "you_might_say": [
+    "the hole inside the letter is too small",
+    "the inside of the o fills up at small sizes",
+    "the white shape inside the letter",
+    "the space inside the a and e is clogged"
+  ],
+  "meaning": "The shape of the space cut out by a letter or group of strokes.",
+  "use": "Open the counterform in the lowercase e so it survives at 14 pixels. Compare it at actual size.",
+  "near": {
+    "word": "Stroke weight",
+    "note": "Weight changes the thickness of the strokes themselves."
+  },
+  "reference": "https://fonts.google.com/knowledge/glossary/counter"
+}

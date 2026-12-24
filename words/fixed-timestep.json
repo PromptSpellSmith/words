@@ -1,0 +1,17 @@
+{
+  "word": "Fixed timestep",
+  "field": "Game design",
+  "you_might_say": [
+    "the game runs faster on my friend's monitor",
+    "everything speeds up at 144 Hz",
+    "he jumps higher on a slow computer",
+    "physics change with the frame rate"
+  ],
+  "meaning": "The game always moves in steps of the same length, and runs as many as the time needs, however fast the screen is.",
+  "use": "On a fast screen the rabbit runs and jumps too fast. Use a fixed timestep of 1/60 of a second, and draw him between steps so he stays smooth. He should jump exactly as high as now on every screen.",
+  "near": {
+    "word": "Delta time",
+    "note": "Delta time multiplies each speed by the time since the last picture. It's simpler, but a jump comes out a little higher or lower on each screen."
+  },
+  "reference": "https://gafferongames.com/post/fix_your_timestep/"
+}

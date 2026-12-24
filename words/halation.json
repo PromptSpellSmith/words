@@ -1,0 +1,18 @@
+{
+  "word": "Halation",
+  "say": "hay-LAY-shun",
+  "field": "Photography",
+  "you_might_say": [
+    "a red glow around the lights like old film",
+    "bright lights should bleed a little",
+    "make it look like it was shot on film at night",
+    "glowing edges around neon signs"
+  ],
+  "meaning": "A halo around a bright area, often caused by light scattering or reflecting within film.",
+  "use": "Add subtle red halation around the lit windows. Keep the shadows clean and the edges of the building sharp.",
+  "near": {
+    "word": "Vignette",
+    "note": "A vignette changes brightness or color toward the edges of a frame."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/halation"
+}

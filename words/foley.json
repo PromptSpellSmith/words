@@ -1,0 +1,18 @@
+{
+  "word": "Foley",
+  "say": "FOH-lee",
+  "field": "Sound",
+  "you_might_say": [
+    "add footsteps that match the walking",
+    "the scene is too silent when he puts the cup down",
+    "sounds for the clothes and the door",
+    "record noises that fit what we see"
+  ],
+  "meaning": "Sounds performed in sync with on-screen actions, often during postproduction.",
+  "use": "Record Foley for the paper boat. Rub a folded sheet against a sleeve in time with each turn.",
+  "near": {
+    "word": "Room tone",
+    "note": "Room tone is the background sound of a space."
+  },
+  "reference": "https://www.merriam-webster.com/dictionary/foley"
+}

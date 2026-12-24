@@ -1,0 +1,18 @@
+{
+  "word": "Phone-wire AA",
+  "say": "fohn wyr ay-AY",
+  "field": "3D",
+  "you_might_say": [
+    "thin wires break into dots far away",
+    "the cables flicker in the distance",
+    "the fence lines disappear and come back",
+    "thin lines look dotted from far off"
+  ],
+  "meaning": "A way to keep thin things whole in the distance. A wire is never drawn thinner than one pixel. Past that point it fades instead. AA is short for anti-aliasing.",
+  "use": "Far away the power lines break into dots, and the dots flicker as I move. Fix it. Use phone-wire AA, or something better.",
+  "near": {
+    "word": "MSAA",
+    "note": "MSAA smooths the edges of everything. Phone-wire AA stops thin things from breaking up. They work well together."
+  },
+  "reference": "https://www.geeks3d.com/20120626/phone-wire-anti-aliasing-dx10-demo/"
+}

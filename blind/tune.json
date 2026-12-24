@@ -1,0 +1,282 @@
+{
+ "Acceptance criteria": [
+  "How do we know the work is actually finished and good enough?",
+  "What has to be true before we can sign off on this as complete?"
+ ],
+ "Anaphora": [
+  "Every new sentence starts with the same phrase again and again.",
+  "Make every line begin with the same few words."
+ ],
+ "Anticipation": [
+  "Show the character winding up or leaning back before the big jump so viewers see it coming.",
+  "I want a little drawback or crouch before the action so the motion feels believable and readable."
+ ],
+ "Beating": [
+  "The wobble I hear when two notes are nearly in tune",
+  "That pulsing throb that slows down as the instruments get closer"
+ ],
+ "Blocking": [
+  "Planning where every actor stands and walks during the scene.",
+  "Deciding who stands where and when they move in the scene."
+ ],
+ "Blue hour": [
+  "That magical time when the sky turns a deep, cool blue after sunset.",
+  "The little window of blue light just before the sun comes up."
+ ],
+ "Caustics": [
+  "Wobbly bright patches a glass of water throws onto the table.",
+  "The wavy bright lines dancing on the pool floor from sunlight."
+ ],
+ "Chiaroscuro": [
+  "Make the bright parts really bright and the shadows really deep so the figure looks solid and three-dimensional.",
+  "Push the contrast between light and darkness on the face so it looks sculpted rather than flat."
+ ],
+ "Color gels": [
+  "Colored plastic sheets I put over the lamps to tint them",
+  "Tinted film I clip onto the light to change its color"
+ ],
+ "Contre-jour": [
+  "Aiming the camera toward the sun so my subject goes dark.",
+  "Shoot into the sun so my friend looks shadowy with bright edges."
+ ],
+ "Counterform": [
+  "The empty space inside a letter, like the hole in an O or a P.",
+  "The negative shape enclosed by the lines of a character."
+ ],
+ "Counterpoint": [
+  "Two different tunes that sound good when played together at once.",
+  "Making two separate voices weave together so they both matter."
+ ],
+ "Coyote time": [
+  "Let players still jump for a split second after they've already run off the edge of a platform.",
+  "Players keep complaining they fall even though they pressed jump in time, so give them a little grace window after stepping off."
+ ],
+ "Dappled light": [
+  "Sunlight coming through the leaves and making spots on the ground",
+  "Patchy sunshine and shade falling across the table under a tree"
+ ],
+ "Day for night": [
+  "Shooting in sunshine but faking it to look like the dark hours.",
+  "Sunny footage darkened so the scene seems like the late hours."
+ ],
+ "Debouncing": [
+  "Only do the thing once the clicking has stopped for a moment.",
+  "Wait until the input settles down before reacting to it."
+ ],
+ "Diegetic sound": [
+  "A song playing from a radio that the actors can hear.",
+  "Noises the characters in the film can actually hear themselves."
+ ],
+ "Direct flash": [
+  "The flash is pointed right at the subject, so everything looks bright and flat with a harsh shadow behind them.",
+  "Using the built-in pop-up flash makes faces look washed out and puts a sharp dark shape right behind the person."
+ ],
+ "Dolly zoom": [
+  "Moving the camera closer while zooming out so the background seems to stretch",
+  "The shot where the background warps but the person stays the same size"
+ ],
+ "Dovetail": [
+  "Making two parts of a story lock together so nothing pulls apart.",
+  "Making two storylines fit together snugly like puzzle pieces."
+ ],
+ "Easing": [
+  "Make the motion start slow, speed up, then slow down gently.",
+  "I want the movement to feel smooth, not sudden or robotic at the ends."
+ ],
+ "Einstein ring": [
+  "A glowing halo in space made by light bending around something heavy.",
+  "A faraway star hidden behind something heavy looks like a perfect circle."
+ ],
+ "Enjambment": [
+  "The sentence keeps running past the end of the line, so the reader has to carry on into the next one.",
+  "I want the thought to spill over into the next line without pausing, so the reader feels rushed along."
+ ],
+ "Fixed timestep": [
+  "Game physics should run at the same speed even if the frame rate drops",
+  "Keep the update steps identical so the game doesn't speed up on fast computers"
+ ],
+ "Foil": [
+  "Someone who behaves very differently from the lead, making their personality shine.",
+  "A side figure in the story who makes the hero seem sharper."
+ ],
+ "Foley": [
+  "Adding footsteps, rustling clothes, and door creaks in post so they match the action.",
+  "Recording everyday noises by hand to match what viewers see happening on screen."
+ ],
+ "Foreshortening": [
+  "A limb looks stubby because it points straight toward the viewer.",
+  "Making a long arm look stubby by pointing it at the viewer."
+ ],
+ "Glissando": [
+  "Slide smoothly from one note up or down to the next instead of jumping between them.",
+  "Drag your finger across the keys so the sound slides through every pitch in between."
+ ],
+ "Gobo": [
+  "A cutout I put in front of a light to throw a pattern of shadows",
+  "A stencil clipped to a spotlight so it projects a shape onto the wall"
+ ],
+ "Golden hour": [
+  "The soft, warm glow right after sunrise or before sunset.",
+  "The amber time of day when the sun sits low and gentle."
+ ],
+ "Halation": [
+  "That glowing fringe that spreads around bright lights in old film photos.",
+  "The hazy red or orange halo that forms around very bright spots in a shot."
+ ],
+ "Height function": [
+  "Make rolling hills appear from a single formula that I can tweak.",
+  "Bumpy land where each spot's rise comes from one simple recipe."
+ ],
+ "Heisenbug": [
+  "The bug vanishes the moment I add a print statement or step through it in the debugger.",
+  "Something breaks only when I'm not watching it, and it goes quiet as soon as I try to look closer."
+ ],
+ "High-key lighting": [
+  "Bright, flat light with hardly any shadows anywhere in the scene",
+  "Soft, airy lighting where everything looks evenly lit and washed out"
+ ],
+ "Hitstop": [
+  "Pausing the action for a split second when a punch connects.",
+  "A tiny freeze after an attack so the blow feels crunchy."
+ ],
+ "Hysteresis": [
+  "Use one cutoff to turn it on and a different one to turn it off, so it doesn't flicker.",
+  "Stop the switch from bouncing back and forth when the value hovers near the line."
+ ],
+ "Idempotence": [
+  "Clicking the button twice does the same as clicking it once.",
+  "Doing a step again after it's already done shouldn't break anything."
+ ],
+ "Inverse kinematics": [
+  "I just place the hand where I want it and the arm bends on its own to get there naturally.",
+  "Instead of rotating every joint by hand, I set the end point and let the rest of the limb follow."
+ ],
+ "Jump buffering": [
+  "Letting players press jump a moment early and still have it count on landing",
+  "Making the jump register if the button was hit just before touching ground"
+ ],
+ "Kerning": [
+  "Nudging two specific letters closer together so they don't look awkward.",
+  "Shrinking the gap between W and A so they look balanced."
+ ],
+ "Leading": [
+  "The amount of space between one line of text and the next.",
+  "How far apart the rows of a paragraph are spaced vertically."
+ ],
+ "Locked-off shot": [
+  "The camera stays bolted down and never pans, tilts, or zooms.",
+  "The camera sits still on a tripod, no movement at all."
+ ],
+ "Low-key lighting": [
+  "Keep most of the scene in darkness and let just a small spot of light pick out the subject.",
+  "I want it moody and mostly dark, with only a little bit of the face or object lit up."
+ ],
+ "Match cut": [
+  "Cutting from one scene to another where the shapes or movement line up",
+  "A transition where a sound or motion carries over into the next shot"
+ ],
+ "Moiré": [
+  "Wavy stripes that show up when two fine patterns are slightly off.",
+  "Swirly waves that appear on a screen when fabric has tiny stripes."
+ ],
+ "Negative space": [
+  "The empty room around the main subject that makes it stand out.",
+  "The open areas between objects that give the eye somewhere to rest."
+ ],
+ "Occlusion": [
+  "One object blocks part of another that sits further back.",
+  "A tree in front hides the cottage behind it."
+ ],
+ "Ostinato": [
+  "A short little phrase keeps looping underneath while the melody and harmonies change above it.",
+  "The same brief riff repeats over and over in the bass while everything else moves around it."
+ ],
+ "Panning": [
+  "Swiveling the camera sideways to follow someone walking across the frame",
+  "Turning the camera left or right while keeping it in one spot"
+ ],
+ "Parallax": [
+  "Close things seem to slide past distant ones as I move.",
+  "Why the buildings race past my window while the moon barely moves."
+ ],
+ "Penumbra": [
+  "The soft, grayish edge of a shadow where the light only partly gets blocked.",
+  "The fuzzy outer part of a shadow, not the dark center."
+ ],
+ "Phone-wire AA": [
+  "Distant thin lines keep getting fainter instead of shrinking to nothing.",
+  "Far-off power lines should fade out rather than flicker or break up."
+ ],
+ "Phyllotaxis": [
+  "The leaves spiral up the stem in a pattern, each one sitting at a set angle from the last.",
+  "Why do the petals and seeds on this flower head arrange themselves in those neat spirals?"
+ ],
+ "Poisson disc sampling": [
+  "Scattering points randomly but keeping them spaced so they never bunch together",
+  "Placing objects at random while making sure no two sit too close"
+ ],
+ "Practical light": [
+  "A lamp, candle or screen that is actually visible in the picture.",
+  "A real lamp sitting inside the scene that the audience can see."
+ ],
+ "Prism": [
+  "A glass wedge that breaks sunlight into a rainbow of colors.",
+  "A clear triangular piece of glass that spreads white light into a spectrum."
+ ],
+ "Proportion": [
+  "How big the nose is compared to the eyes and the face.",
+  "Whether the arm length fits well with the rest of the body."
+ ],
+ "Race condition": [
+  "The result changes depending on which thread happens to finish first, so it works sometimes and fails other times.",
+  "Two parts of the program grab the same thing at nearly the same moment and the outcome depends on who gets there first."
+ ],
+ "Rim light": [
+  "A glowing outline behind the subject that traces its edges",
+  "Light from behind that makes a thin bright line around the person"
+ ],
+ "Rubato": [
+  "Speeding up and slowing down a melody to sound more heartfelt.",
+  "Letting the beat breathe, stretching some notes and rushing others."
+ ],
+ "Sfumato": [
+  "Blending colors so softly that outlines fade into the background, like Leonardo's portraits.",
+  "Smoky, hazy transitions between shades where you can't see where one tone ends."
+ ],
+ "Silhouette": [
+  "A person filled solid black so only their edge shows.",
+  "A figure drawn as one dark blob, with no inside lines."
+ ],
+ "Snoot": [
+  "Clip a little tube onto the lamp so it throws a tight, narrow circle of light instead of spreading out.",
+  "I need a cone attachment on the light to focus the beam down to a small spot."
+ ],
+ "Staging": [
+  "Arranging the poses and framing so the main idea is obvious at a glance",
+  "Setting up the action so the audience immediately sees what matters"
+ ],
+ "Tracking": [
+  "Spreading out or squeezing all the letters in a paragraph evenly.",
+  "Making a whole headline feel airier with more room between letters."
+ ],
+ "Tunnelling": [
+  "A fast object skips right over a thin wall between two frames without ever touching it.",
+  "Something zips so quickly through a barrier that the game misses the collision entirely."
+ ],
+ "Underlighting": [
+  "Shining a torch up from beneath someone's chin to make spooky shadows.",
+  "Shadows that climb upward on a face because the source sits low."
+ ],
+ "Vernacular": [
+  "The everyday way people in this area actually talk, with their own slang and local phrasing.",
+  "I want the dialogue to sound like how regular folks in that community really speak, not like a textbook."
+ ],
+ "Volumetric light": [
+  "Visible beams of light cutting through the haze, dust, or fog in the air",
+  "Light rays you can actually see floating through the smoke or mist"
+ ],
+ "Whip pan": [
+  "A super quick camera swing that blurs everything into streaks.",
+  "Turning the camera so fast the picture smears for a moment."
+ ]
+}

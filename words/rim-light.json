@@ -1,0 +1,18 @@
+{
+  "word": "Rim light",
+  "say": "rim lyt",
+  "field": "Light",
+  "you_might_say": [
+    "he disappears into the dark background",
+    "a thin bright line around her shoulders",
+    "separate the subject from the background with light",
+    "light the edge from behind"
+  ],
+  "meaning": "Light from behind that draws a thin bright line around a subject's edge.",
+  "use": "Add a rim light from behind and to the left so the dark coat separates from the dark wall.",
+  "near": {
+    "word": "Fill light",
+    "note": "A fill light softens the shadows on the side facing the camera."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Rim_light"
+}

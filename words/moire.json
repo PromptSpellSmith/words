@@ -1,0 +1,18 @@
+{
+  "word": "Moiré",
+  "say": "mwah-RAY",
+  "field": "Pattern",
+  "you_might_say": [
+    "weird wavy lines on the striped shirt",
+    "the grid shimmers when I zoom out",
+    "strange bands when two patterns overlap",
+    "the fence flickers in the distance"
+  ],
+  "meaning": "The wide bands that appear when two fine patterns overlap and don't quite line up.",
+  "use": "Lay two sheets of thin vertical lines over each other. Turn the top one from 0 to 6 degrees as I scroll, so the moiré does all the moving.",
+  "near": {
+    "word": "Beating",
+    "note": "Beating is the same effect in sound: two things almost match, and the difference becomes something you notice."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Moir%C3%A9_pattern"
+}

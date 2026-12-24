@@ -1,0 +1,17 @@
+{
+  "word": "Prism",
+  "say": "PRIZ-um",
+  "field": "Light",
+  "you_might_say": [
+    "split the light into a rainbow",
+    "rainbow streaks across the photo",
+    "colors coming out of glass"
+  ],
+  "meaning": "A clear shape that splits white light into its colors.",
+  "use": "Hold a prism to the window so a small rainbow lands on the baby's blanket.",
+  "near": {
+    "word": "Lens flare",
+    "note": "A flare is stray light inside the lens. A prism makes its colors in the scene."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Prism_(optics)"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "Contre-jour",
+  "say": "KON-truh ZHOOR",
+  "field": "Photography",
+  "you_might_say": [
+    "shoot into the sun",
+    "the subject dark against a bright window",
+    "her outline glowing against the light",
+    "sun behind the person, face in shade"
+  ],
+  "meaning": "Shooting toward the light, so the subject goes dark and its edges glow.",
+  "use": "Shoot the fisherman contre-jour at sunrise, dark against the water, with light around his hat.",
+  "near": {
+    "word": "Silhouette",
+    "note": "A silhouette is the dark shape itself. Contre-jour is how you light it."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Contre-jour"
+}

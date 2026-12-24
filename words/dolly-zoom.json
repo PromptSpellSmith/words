@@ -1,0 +1,18 @@
+{
+  "word": "Dolly zoom",
+  "say": "DOL-ee zoom",
+  "field": "Film",
+  "you_might_say": [
+    "the background stretches while the face stays the same size",
+    "that dizzy effect from Vertigo",
+    "the hallway gets longer behind her",
+    "the world warps around him as he realizes"
+  ],
+  "meaning": "Move the camera and change the focal length in opposite ways to keep a subject the same size.",
+  "use": "Dolly toward the vase and zoom out to match. Keep its rim the same width as the corridor stretches.",
+  "near": {
+    "word": "Zoom out",
+    "note": "Zooming out alone changes how much of the frame the subject fills."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Dolly_zoom"
+}

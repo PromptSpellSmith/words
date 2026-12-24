@@ -1,0 +1,15 @@
+{
+  "name": "words",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Say what's wrong in plain words. Get the word for it.",
+  "type": "module",
+  "bin": { "word": "word.mjs" },
+  "exports": "./find.mjs",
+  "files": ["word.mjs", "find.mjs", "words"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "repository": "github:PromptSpellSmith/words",
+  "homepage": "https://promptspellsmith.com/words",
+  "license": "MIT"
+}

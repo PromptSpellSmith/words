@@ -1,0 +1,17 @@
+{
+  "word": "Einstein ring",
+  "say": "INE-styne ring",
+  "field": "Astronomy",
+  "you_might_say": [
+    "bend the stars around the black hole",
+    "light that curves around the galaxy",
+    "a ring of light around a heavy thing in space"
+  ],
+  "meaning": "The circle of light you see when a far galaxy sits exactly behind something heavy, which bends its light around all sides.",
+  "use": "Put a far galaxy exactly behind the black hole so its light bends into a full Einstein ring. Then drift the camera sideways until the ring breaks into two arcs.",
+  "near": {
+    "word": "Gravitational lensing",
+    "note": "Lensing is the bending. The ring is the special case where everything lines up."
+  },
+  "reference": "https://en.wikipedia.org/wiki/Einstein_ring"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "Anticipation",
+  "say": "an-tis-uh-PAY-shun",
+  "field": "Animation",
+  "you_might_say": [
+    "he jumps out of nowhere",
+    "make him crouch before he jumps",
+    "wind up before the punch",
+    "the move needs a hint that it is coming"
+  ],
+  "meaning": "A preparatory action that lets you read the movement to come.",
+  "use": "Add two frames of anticipation. Let the hare crouch just before takeoff, with no delay in the input response.",
+  "near": {
+    "word": "Follow-through",
+    "note": "Follow-through continues movement after the main action stops."
+  },
+  "reference": "https://www.adobe.com/uk/creativecloud/animation/discover/principles-of-animation.html"
+}
