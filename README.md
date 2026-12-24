@@ -45,9 +45,9 @@ We wrote the phrases, so testing with our own would prove nothing. We had GPT-6.
 
 So it's good, and it isn't magic. [The rules](blind/RULES.md) came before the phrases. Here are some it still gets wrong:
 
-> Could you shine the light through a paper towel roll? *(snoot)*
-> We shot this at lunch. Can it look like 2 a.m.? *(day for night)*
-> Can she start a twirl at six and finish it at sixty? *(match cut)*
+- "Could you shine the light through a paper towel roll?" That's a snoot.
+- "We shot this at lunch. Can it look like 2 a.m.?" Day for night.
+- "Can she start a twirl at six and finish it at sixty?" A match cut.
 
 See them all with `node blind/score.mjs test --misses`.
 
