@@ -27,6 +27,11 @@ const paint = (code) => (s) => (color ? `\x1b[${code}m${s}\x1b[0m` : s);
 const marker = (s) => (color ? paint('1;30;48;5;221')(` ${s} `) : s);
 const quiet = paint(2);
 
+/** Long lines break between words on a screen. In a pipe they stay whole, for grep and for agents. */
+const wide = Math.min(process.stdout.columns ?? 80, 88);
+const wrap = (s) =>
+  process.stdout.isTTY ? s.replace(new RegExp(`(?=.{${wide},})(.{1,${wide - 1}}) `, 'g'), '$1\n') : s;
+
 const plain = (s) =>
   s
     .toLowerCase()
@@ -38,11 +43,11 @@ const byName = words.find((w) => plain(w.word) === plain(said));
 function show(w, others = []) {
   const out = [
     `${marker(w.word)}  ${quiet([w.say && `/${w.say}/`, w.field].filter(Boolean).join('  '))}`,
-    w.meaning,
+    wrap(w.meaning),
     '',
-    `Say: ${w.use}`,
+    wrap(`Say: ${w.use}`),
   ];
-  if (w.near) out.push(quiet(`Not ${w.near.word.toLowerCase()}: ${w.near.note}`));
+  if (w.near) out.push(quiet(wrap(`Not ${w.near.word.toLowerCase()}: ${w.near.note}`)));
   if (others.length) out.push('', `Or did you mean ${others.map((o) => o.word.toLowerCase()).join(', or ')}?`);
   return [...out, quiet(`${SITE}/${w.slug}`)].join('\n');
 }
